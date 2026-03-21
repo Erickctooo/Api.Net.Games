@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="GamesApi/GamesApi.csproj" />
+  <Project Path="GamesDomain/GamesDomain.csproj" />
+  <Project Path="GamesInfrastructure/GamesInfrastructure.csproj" />
 </Solution>

@@ -1,0 +1,12 @@
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\bin\Debug\net10.0\GamesDomain.deps.json
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\bin\Debug\net10.0\GamesDomain.dll
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\bin\Debug\net10.0\GamesDomain.pdb
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\obj\Debug\net10.0\GamesDomain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\obj\Debug\net10.0\GamesDomain.AssemblyInfoInputs.cache
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\obj\Debug\net10.0\GamesDomain.AssemblyInfo.cs
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\obj\Debug\net10.0\GamesDomain.csproj.CoreCompileInputs.cache
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\obj\Debug\net10.0\GamesDomain.sourcelink.json
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\obj\Debug\net10.0\GamesDomain.dll
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\obj\Debug\net10.0\refint\GamesDomain.dll
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\obj\Debug\net10.0\GamesDomain.pdb
+C:\Users\erick\Documentos\.net\GamesApi\GamesDomain\obj\Debug\net10.0\ref\GamesDomain.dll

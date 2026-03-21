@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesInfrastructure\\GamesInfrastructure.csproj": {}
+    "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesInfrastructure\\GamesInfrastructure.csproj": {}
   },
   "projects": {
-    "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj": {
+    "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj",
+        "projectUniqueName": "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj",
         "projectName": "GamesDomain",
-        "projectPath": "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj",
+        "projectPath": "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj",
         "packagesPath": "C:\\Users\\erick\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesDomain\\obj\\",
+        "outputPath": "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesDomain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -343,14 +343,14 @@
         }
       }
     },
-    "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesInfrastructure\\GamesInfrastructure.csproj": {
+    "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesInfrastructure\\GamesInfrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesInfrastructure\\GamesInfrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesInfrastructure\\GamesInfrastructure.csproj",
         "projectName": "GamesInfrastructure",
-        "projectPath": "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesInfrastructure\\GamesInfrastructure.csproj",
+        "projectPath": "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesInfrastructure\\GamesInfrastructure.csproj",
         "packagesPath": "C:\\Users\\erick\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesInfrastructure\\obj\\",
+        "outputPath": "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesInfrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -371,8 +371,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj": {
-                "projectPath": "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj"
+              "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj": {
+                "projectPath": "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj"
               }
             }
           }
@@ -392,6 +392,16 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.72, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

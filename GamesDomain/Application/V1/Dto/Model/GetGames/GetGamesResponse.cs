@@ -2,9 +2,12 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace GamesDomain.GetGames
+namespace GamesDomain.Application.V1.Dto.Model.GetGames
 {
-    internal class GetGamesResponse
+    public class GetGamesResponse
     {
+        public required string Name { get; set; }
+        public required string Platform { get; set; }
+        public decimal Price { get; set; }
     }
 }

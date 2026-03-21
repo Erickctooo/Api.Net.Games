@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj",
+      "projectUniqueName": "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj",
       "projectName": "GamesDomain",
-      "projectPath": "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj",
+      "projectPath": "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesDomain\\GamesDomain.csproj",
       "packagesPath": "C:\\Users\\erick\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\erick\\Desktop\\.net\\GamesApi\\GamesDomain\\obj\\",
+      "outputPath": "C:\\Users\\erick\\Documentos\\.net\\GamesApi\\GamesDomain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

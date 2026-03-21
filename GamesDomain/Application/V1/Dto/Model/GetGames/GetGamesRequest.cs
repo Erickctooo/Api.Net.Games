@@ -2,9 +2,10 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace GamesDomain.GetGames
+namespace GamesDomain.Application.V1.Dto.Model.GetGames
 {
-    internal class GetGamesRequest
+    public class GetGamesRequest
     {
+        public required string Name {  get; set; }
     }
 }

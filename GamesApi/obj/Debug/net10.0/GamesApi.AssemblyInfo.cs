@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GamesApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2f59661f23fe10f2b4c255c7ba2a0b611b231ef5")]
 [assembly: System.Reflection.AssemblyProductAttribute("GamesApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GamesApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
